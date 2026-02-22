@@ -1,77 +1,134 @@
-# AI Summary - 智能网页摘要 Chrome 扩展
+<div align="center">
 
-> 一键 AI 总结任意网页内容，支持中英文自动识别。
+# 🤖 AI Summary — Smart Web Page Summarizer
 
-## ✨ 功能特性
+**One-click AI-powered summaries for any web page. Stop reading, start understanding.**
 
-- **一键摘要** — 点击图标或快捷键，秒级生成网页摘要
-- **中英文自动识别** — 自动检测语言，用原文语言输出
-- **三种摘要长度** — 简短(~100字) / 标准(~300字) / 详细(~600字)
-- **历史记录** — 自动保存最近50条摘要
-- **导出 Markdown** — 一键导出为 .md 文件
-- **快捷键** — `Ctrl+Shift+S` (Mac: `Cmd+Shift+S`)
+一键 AI 智能网页摘要，支持中英文自动识别，让阅读效率飞起来 🚀
 
-## 🚀 安装方法
+[![GitHub stars](https://img.shields.io/github/stars/Lifa-su/ai-summary-ext?style=social)](https://github.com/Lifa-su/ai-summary-ext/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Lifa-su/ai-summary-ext?style=social)](https://github.com/Lifa-su/ai-summary-ext/network/members)
+[![GitHub license](https://img.shields.io/github/license/Lifa-su/ai-summary-ext?color=blue)](https://github.com/Lifa-su/ai-summary-ext/blob/main/LICENSE)
+[![GitHub issues](https://img.shields.io/github/issues/Lifa-su/ai-summary-ext?color=orange)](https://github.com/Lifa-su/ai-summary-ext/issues)
+[![Chrome Manifest V3](https://img.shields.io/badge/Manifest-V3-brightgreen?logo=googlechrome&logoColor=white)](https://developer.chrome.com/docs/extensions/mv3/)
+[![Powered by DeepSeek](https://img.shields.io/badge/AI-DeepSeek-blueviolet?logo=openai&logoColor=white)](https://platform.deepseek.com/)
 
-### 开发者模式安装
+</div>
 
-1. 打开 Chrome，地址栏输入 `chrome://extensions/`
-2. 右上角开启「开发者模式」
-3. 点击「加载已解压的扩展程序」
-4. 选择 `ai-summary-ext` 文件夹
-5. 扩展图标出现在工具栏，安装完成！
+---
 
-### 配置 API Key
+<!-- 📸 Screenshots — replace with actual screenshots -->
+<div align="center">
+  <img src="https://via.placeholder.com/700x400?text=AI+Summary+Screenshot" alt="AI Summary Demo" width="700"/>
+  <br/>
+  <em>👆 Replace with actual extension screenshot</em>
+</div>
 
-1. 点击扩展图标，点右上角 ⚙️ 设置
-2. 输入你的 DeepSeek API Key
-   - 从 [platform.deepseek.com](https://platform.deepseek.com/api_keys) 获取
-   - DeepSeek API 价格极低，几乎可以忽略不计
-3. 保存设置，开始使用
+---
 
-## 📖 使用方法
+## ✨ Features
 
-1. 打开任意网页
-2. 点击工具栏的 AI Summary 图标（或按 `Ctrl+Shift+S`）
-3. 选择摘要长度（简短/标准/详细）
-4. 点击「✨ 一键摘要」
-5. 等待几秒，摘要生成完毕
-6. 可复制、导出 Markdown、或查看历史记录
+| Feature | Description |
+|---------|-------------|
+| 🖱️ **One-Click Summary** | Click the icon or use keyboard shortcut — get a summary in seconds |
+| 🌐 **Bilingual Auto-Detection** | Automatically detects Chinese & English, outputs in the same language |
+| 📏 **3 Summary Lengths** | Brief (~100 words), Standard (~300 words), or Detailed (~600 words) |
+| 📚 **Summary History** | Auto-saves your last 50 summaries for easy reference |
+| 📝 **Markdown Export** | One-click export to `.md` file for notes & documentation |
+| ⌨️ **Keyboard Shortcut** | `Ctrl+Shift+S` (Mac: `Cmd+Shift+S`) for power users |
+| 🌙 **Beautiful Dark UI** | Clean, minimal popup that doesn't get in your way |
+| 🔒 **Privacy First** | No tracking, no analytics — your data stays on your device |
 
-## 💰 定价
+## 🚀 Quick Start
 
-| 版本 | 价格 | 功能 |
-|------|------|------|
-| 免费版 | $0 | 每天 5 次摘要 |
-| Pro 版 | $3.99/月 | 无限次摘要 |
+### Installation (Developer Mode / 开发者模式安装)
 
-## 🏗️ 技术栈
+1. Clone this repo:
+   ```bash
+   git clone https://github.com/Lifa-su/ai-summary-ext.git
+   ```
+2. Open Chrome → navigate to `chrome://extensions/`
+3. Enable **Developer Mode** (top-right toggle)
+4. Click **"Load unpacked"** → select the `ai-summary-ext` folder
+5. The extension icon appears in your toolbar — you're all set! 🎉
 
-- Chrome Manifest V3
-- 纯 JavaScript（零依赖）
-- DeepSeek API (deepseek-chat)
-- Content Script 智能正文提取
+### Configure API Key
 
-## 📁 项目结构
+1. Click the extension icon → tap the ⚙️ **Settings** gear
+2. Enter your **DeepSeek API Key**
+   - Get one at [platform.deepseek.com](https://platform.deepseek.com/api_keys) (pricing is extremely affordable)
+3. Save → Start summarizing!
+
+## 📖 Usage
+
+1. Open any web page
+2. Click the **AI Summary** icon (or press `Ctrl+Shift+S` / `Cmd+Shift+S`)
+3. Choose summary length: **Brief** / **Standard** / **Detailed**
+4. Click **"✨ Summarize"**
+5. Copy, export to Markdown, or browse your history
+
+## 💰 Pricing
+
+| Plan | Price | Includes |
+|------|-------|----------|
+| 🆓 Free | $0 | 5 summaries / day |
+| ⭐ Pro | $3.99/mo | Unlimited summaries |
+
+## 💡 Perfect For
+
+- 📖 **Researchers** scanning multiple papers
+- 🎓 **Students** studying online materials
+- 💼 **Professionals** catching up on industry news
+- ✍️ **Content creators** gathering information
+- ⏰ **Anyone** who values their time
+
+## 🛠 Tech Stack
+
+| Technology | Purpose |
+|-----------|---------|
+| [Chrome Manifest V3](https://developer.chrome.com/docs/extensions/mv3/) | Extension framework |
+| Vanilla JavaScript | Zero dependencies, lightweight & fast |
+| [DeepSeek API](https://platform.deepseek.com/) | AI-powered summarization (deepseek-chat) |
+| Content Script | Smart article content extraction |
+
+## 📦 Project Structure
 
 ```
 ai-summary-ext/
-├── manifest.json      # 扩展配置
-├── popup.html         # 弹窗界面
-├── popup.css          # 样式
-├── popup.js           # 弹窗逻辑
-├── content.js         # 网页正文提取
-├── background.js      # 后台服务（API调用、用量管理）
-├── icons/             # 扩展图标
-│   ├── icon16.png
-│   ├── icon48.png
-│   └── icon128.png
+├── manifest.json       # Extension config (Manifest V3)
+├── popup.html          # Popup UI
+├── popup.css           # Styles (dark theme)
+├── popup.js            # Popup logic & interactions
+├── content.js          # Web page content extraction
+├── background.js       # Service worker (API calls, usage tracking)
+├── icons/              # Extension icons (16/48/128px)
 └── README.md
 ```
 
-## 📝 更新日志
+## 🤝 Contributing
 
-### v1.0.0
-- 初始版本
-- 一键摘要、三种长度、历史记录、Markdown 导出
-- 快捷键支持
+Contributions are welcome! Here's how you can help:
+
+1. **Fork** this repository
+2. **Create** a feature branch: `git checkout -b feature/amazing-feature`
+3. **Commit** your changes: `git commit -m 'Add amazing feature'`
+4. **Push** to the branch: `git push origin feature/amazing-feature`
+5. **Open** a Pull Request
+
+Feel free to [open an issue](https://github.com/Lifa-su/ai-summary-ext/issues) for bug reports, feature requests, or questions.
+
+## 📄 License
+
+This project is open source. See the [LICENSE](LICENSE) file for details.
+
+---
+
+<div align="center">
+
+**If you find this useful, give it a ⭐ — it helps a lot!**
+
+如果觉得好用，请给个 ⭐ Star 支持一下！
+
+Made with ❤️ by [Lifa-su](https://github.com/Lifa-su)
+
+</div>
