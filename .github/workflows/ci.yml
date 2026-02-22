@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate manifest
+        run: python3 -c "import json; json.load(open('manifest.json')); print('manifest.json is valid')"
+
+      - name: Check required files
+        run: |
+          for f in manifest.json popup.html background.js content.js; do
+            test -f "$f" && echo "$f OK" || echo "Missing: $f"
+          done

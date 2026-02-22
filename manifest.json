@@ -3,6 +3,8 @@
   "name": "AI Summary - Smart Web Summarizer",
   "version": "1.0.0",
   "description": "One-click AI-powered web page summaries. Supports Chinese & English auto-detection.",
+  "minimum_chrome_version": "110",
+  "homepage_url": "https://github.com/Lifa-su/ai-summary-ext",
   "permissions": ["activeTab", "storage", "scripting"],
   "host_permissions": ["https://api.deepseek.com/*"],
   "action": {
